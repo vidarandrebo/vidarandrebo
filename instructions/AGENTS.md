@@ -12,6 +12,10 @@
 - Prioritize security: never commit secrets, API keys, or sensitive credentials.
 - If the project has a `.editorconfig`, use it.
 
+## Shell preferences
+
+- When choosing a shell or interpreter to run commands, prefer Bash, including on Windows when available; use Python next, then PowerShell, and Ruby only as a last resort.
+
 ## Git Preferences
 
 - Never create a git commit, push changes, create or merge a pull request, or post/edit GitHub comments or reviews unless I explicitly requested that specific action. Reading GitHub data and inspecting local files is allowed.
